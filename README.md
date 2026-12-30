@@ -30,7 +30,7 @@ Tested on made-up files that follow Meta's format, not on every version of the d
 
 If you need the messages for a court, HR or landlord file, the same page can make a numbered exhibit: cover sheet, a number on each message, visible gaps, and the SHA-256 of the download and of each photo. That costs €9 once. It is not a certification of authenticity. Ask your lawyer what format they need.
 
-See also: [slack-export-to-pdf](https://github.com/martincrescenzo-dotcom/slack-export-to-pdf), [whatsapp-chat-to-pdf](https://github.com/martincrescenzo-dotcom/whatsapp-chat-to-pdf), [telegram-chat-to-pdf](https://github.com/martincrescenzo-dotcom/telegram-chat-to-pdf), [discord-chat-to-pdf](https://github.com/martincrescenzo-dotcom/discord-chat-to-pdf), [sms-backup-to-pdf](https://github.com/martincrescenzo-dotcom/sms-backup-to-pdf).
+See also: [slack-export-to-pdf](https://github.com/martincrescenzo-dotcom/slack-export-to-pdf), [whatsapp-chat-to-pdf](https://github.com/martincrescenzo-dotcom/whatsapp-chat-to-pdf), [telegram-chat-to-pdf](https://github.com/martincrescenzo-dotcom/telegram-chat-to-pdf), [discord-chat-to-pdf](https://github.com/martincrescenzo-dotcom/discord-chat-to-pdf), [sms-backup-to-pdf](https://github.com/martincrescenzo-dotcom/sms-backup-to-pdf), [line-chat-to-pdf](https://github.com/martincrescenzo-dotcom/line-chat-to-pdf).
 
 Not affiliated with Meta. I maintain both this script and ChatExhibit.
 
